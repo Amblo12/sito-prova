@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amblo12 · Laboratorio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111b30;color:#f5f4ec;font:1rem system-ui;min-height:100svh;display:grid;place-items:center}
+main{width:min(90%,960px);padding:3rem 0}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+header{letter-spacing:.12em;font-size:.85rem}
+section{padding:10vh 0;border-block:1px solid #ffffff38;margin:2rem 0}
+h1{font-size:clamp(3rem,10vw,8rem);letter-spacing:-.07em;margin:0}
+span,output{color:#abf5c5}
+button{border:none;border-radius:2rem;background:#abf5c5;color:#111b30;font:inherit;font-weight:bold;padding:1rem 1.6rem;cursor:pointer}
+button:hover{background:white}
+</style>
+</head>
+<body>
+<main>
+<header><strong>AMBLO12</strong> LAB / 01</header>
+<section><h1>Ciao, mondo<span>.</span></h1>
+<p>Questo è il mio spazio per sperimentare con il web.</p></section>
+<footer><button>Prova il contatore</button><output aria-live="polite">0 clic</output></footer>
+</main>
+<script>
+let clicks = 0;
+document.querySelector('button').addEventListener('click', () => {
+  document.querySelector('output').textContent = ++clicks + ' clic';
+});
+</script>
+</body></html>
